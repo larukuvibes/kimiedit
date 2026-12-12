@@ -1,0 +1,4 @@
+KimiEdit - aplikasi edit foto & video Android dengan AI.
+Repo ini hanya berisi rilis APK untuk diunduh publik. Unduh APK terbaru dari halaman Releases.
+Blog resmi: https://kimilabs.blogspot.com
+
